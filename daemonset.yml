@@ -3,7 +3,7 @@ apiVersion: apps/v1
 kind: DaemonSet
 metadata:
   name: my-daemonset
-  namespace: vamsi
+  namespace: nikkins
 spec:
   selector:
     matchLabels:
